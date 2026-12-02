@@ -1,0 +1,11 @@
+{
+  "name": "peter-greek-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "render": "node scripts/build.mjs --snapshot",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" }
+}

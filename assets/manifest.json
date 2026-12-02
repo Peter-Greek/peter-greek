@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-02T08:31:26.466Z",
+  "files": [
+    {
+      "name": "hero-dark.svg",
+      "sha256": "19bb4f74f6c63342cff421366f416af634829d656a22dddd854c8443559ad9aa"
+    },
+    {
+      "name": "bcgn-dark.svg",
+      "sha256": "1031bdc9aec05a4ac5d673b406e18d319319dfa1c499c405dbb398eb2e81c7a4"
+    },
+    {
+      "name": "onami-dark.svg",
+      "sha256": "c672929d0268084077602cfed8f2837b911b1ae990457d27ee11a164497b337d"
+    },
+    {
+      "name": "orbit-dark.svg",
+      "sha256": "b4cbc583489264d6fb86950239a31b133099e623a3e2d6313d99b6c9a2979c91"
+    },
+    {
+      "name": "blainedeck-dark.svg",
+      "sha256": "a49d4e9de54814676ce1f31f8dcd8b6f49865d9a29f5374474195f9956ab22de"
+    },
+    {
+      "name": "xlua-dark.svg",
+      "sha256": "424382167d8312d7be1df0e74c54c9578a5502992f7659b046d11cf76b60612f"
+    },
+    {
+      "name": "activity-dark.svg",
+      "sha256": "4d19b8d087b6ff4b47bd695e120eb59dfca7d7d5764d9ef5d4b17be42ec721a4"
+    },
+    {
+      "name": "languages-dark.svg",
+      "sha256": "fb991e21215c51769d7cae815c3cb1b1796143db4824277d76b966e6490cd137"
+    },
+    {
+      "name": "hero-mobile-dark.svg",
+      "sha256": "6145ab305884f6587a284953f330a8db4108a967f8b22294c9141dbda70bda0e"
+    },
+    {
+      "name": "bcgn-mobile-dark.svg",
+      "sha256": "4489ef1307a79ec7aa2f0e34929c1789d5df217fb53f72e184a3c82c186cdee9"
+    },
+    {
+      "name": "onami-mobile-dark.svg",
+      "sha256": "579c3c60f47608a0456b536d4b34bdfcbed6b03b199e8666eb3d1b166e2ab5f1"
+    },
+    {
+      "name": "orbit-mobile-dark.svg",
+      "sha256": "a6e9f33fab73372fdbde818a8dd0577a7db80fafdbbfc4a765fb8ab0c854f521"
+    },
+    {
+      "name": "blainedeck-mobile-dark.svg",
+      "sha256": "df3c3b7cdff566aad8dce89973f9dae1f40463ae601790c80e2ccde94b657dfa"
+    },
+    {
+      "name": "xlua-mobile-dark.svg",
+      "sha256": "fe201c5c5d2a655674a5fbdb47cfc875a9e4ca4e7c2083e7740fd2f2305cf7c3"
+    },
+    {
+      "name": "activity-mobile-dark.svg",
+      "sha256": "ddcb3108b2a124bb9368da6ec58c2ba763b4108abd5362e016503fbab41192a5"
+    },
+    {
+      "name": "languages-mobile-dark.svg",
+      "sha256": "7e2bcf188c6eb061a43b663703f2b95510e91ae00092acbe575c34b829d1b87e"
+    },
+    {
+      "name": "hero-light.svg",
+      "sha256": "1904500564ecb93b7c0c55893bbad0fbd68997ee96244403571c6c03c74061ce"
+    },
+    {
+      "name": "bcgn-light.svg",
+      "sha256": "9f2deab441c718bdc20a414ee6d232ed7645e5954266bf680936d1381a8f9946"
+    },
+    {
+      "name": "onami-light.svg",
+      "sha256": "be9f1005b280a136eb8906724e2b80fe1d9477f00003092af83b8b9b4a91f5ec"
+    },
+    {
+      "name": "orbit-light.svg",
+      "sha256": "c8db5f53624f9e39225d302cd1855d3ac46e3665fa3af7e8428bd86226776dde"
+    },
+    {
+      "name": "blainedeck-light.svg",
+      "sha256": "fecc718557fb8e94f66efcef78b492eb5b7ed68780124a7634e3ba0251c88bd9"
+    },
+    {
+      "name": "xlua-light.svg",
+      "sha256": "851000427fd8421046baa46c7959227be1696b7035606d069bc7ba060bf6a6bf"
+    },
+    {
+      "name": "activity-light.svg",
+      "sha256": "1f6a0fa32f6cd26cd8f80fa682a0763aeee1e123e0ef58db811d638bc70fd339"
+    },
+    {
+      "name": "languages-light.svg",
+      "sha256": "e98c6df3e32e98a28d0e0d3c7efb6978a0a4f730de856bb5c750241f1c2c1931"
+    },
+    {
+      "name": "hero-mobile-light.svg",
+      "sha256": "db68ed722179a7c5bd9ec740ec9414c82b3d7e9a6df6a6ac7ce6de6d1c2aa9c7"
+    },
+    {
+      "name": "bcgn-mobile-light.svg",
+      "sha256": "caec0d67b4261def92bce919b744b1788651e21a85a25d4edac4ce8d36e399fd"
+    },
+    {
+      "name": "onami-mobile-light.svg",
+      "sha256": "785c03c6da48bd74dcf94cecd012d9e8d262c8d83f5e496a637a918b23707ff6"
+    },
+    {
+      "name": "orbit-mobile-light.svg",
+      "sha256": "1fa5c9553d3b266b515be8ea261f7ec78f7e99262d43017232f7a1990aa79d6c"
+    },
+    {
+      "name": "blainedeck-mobile-light.svg",
+      "sha256": "58e69e1441b345bb6c8dd8a8ccf05f656e3a82548ed506713fc00bb572772e5a"
+    },
+    {
+      "name": "xlua-mobile-light.svg",
+      "sha256": "846f9de3e9f671c0a0317cc0e397f83e753c5ee6b363b502269c0ccd95571d78"
+    },
+    {
+      "name": "activity-mobile-light.svg",
+      "sha256": "32a40437c03d88708b2de9035fbc9618d22bc07cc7699ed3c25622bda71bee49"
+    },
+    {
+      "name": "languages-mobile-light.svg",
+      "sha256": "749b57f23e97968fa4429792f2c4e786f268b44cffe78b6272deb766c577b2eb"
+    }
+  ]
+}
