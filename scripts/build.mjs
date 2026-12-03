@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { themes, hero, bcgn, project, activity, languages, mobile } from './render.mjs';
+import { logoSvg } from './logo.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const date=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
@@ -50,6 +51,8 @@ for(const [name,t] of Object.entries(themes)) {
 const files=Object.entries(assets).map(([name,content])=>({name,sha256:createHash('sha256').update(content).digest('hex')}));
 const manifest={schema:1,generatedAt:data.generatedAt,files};
 await mkdir(root+'assets',{recursive:true}); await mkdir(root+'data',{recursive:true});
+await mkdir(root+'brand',{recursive:true});
+for(const [name,t] of Object.entries(themes)) await writeFile(root+`brand/pg-${name}.svg`,logoSvg(t));
 for(const [name,content] of Object.entries(assets)) { await writeFile(root+`assets/${name}.tmp`,content); await rename(root+`assets/${name}.tmp`,root+`assets/${name}`); }
 await writeFile(root+'assets/manifest.json',JSON.stringify(manifest,null,2)+'\n');
 if(!offline) await writeFile(root+'data/public-github.json',JSON.stringify(data,null,2)+'\n');

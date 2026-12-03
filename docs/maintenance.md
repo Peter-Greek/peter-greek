@@ -2,6 +2,8 @@
 
 The profile README is the portfolio. `scripts/render.mjs` defines the vector artwork in two color schemes. No external images, fonts, badges, or image-generation services are needed.
 
+The personal logo is a geometric PG monogram. Its G folds inward like a Greek key, with square terminals and chamfered corners. `scripts/logo.mjs` is the editable source used by both header layouts. `brand/pg-dark.svg` and `brand/pg-light.svg` are generated, transparent standalone versions for use on dark and light backgrounds.
+
 ## Refresh
 
 The `Refresh profile graphics` GitHub Actions workflow runs every six hours and can be dispatched manually. It uses the repository's built-in `GITHUB_TOKEN` to query GitHub, tests the statistics logic, and commits the generated SVGs and public data. It needs `contents: write`; no personal token or SSH key is stored in the repository.

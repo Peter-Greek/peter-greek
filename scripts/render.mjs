@@ -1,3 +1,5 @@
+import { monogram } from './logo.mjs';
+
 export const themes = {
   dark: { bg: '#101820', panel: '#151f29', ink: '#f4f0e8', muted: '#a6b5c3', line: '#30404e', accent: '#f3ad73', mint: '#9dd6c5', faint: '#1c2b36', purple: '#c1b4ed' },
   light: { bg: '#f6f3ed', panel: '#eeeae2', ink: '#17252f', muted: '#526773', line: '#cdcfc8', accent: '#9a492b', mint: '#246f60', faint: '#e1e5df', purple: '#6e589b' },
@@ -9,9 +11,6 @@ const mono = 'font-family="Consolas,DejaVu Sans Mono,monospace" letter-spacing="
 function svg(w, h, title, t, body) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${escapeXml(title)}"><title>${escapeXml(title)}</title><g font-family="Arial,Helvetica,sans-serif"><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="18" fill="${t.bg}" stroke="${t.line}"/>${body}</g></svg>\n`;
 }
-function orbital(t, x, y, scale = 1) {
-  return `<g transform="translate(${x} ${y}) scale(${scale})" fill="none"><circle r="112" stroke="${t.line}"/><circle r="82" stroke="${t.line}" stroke-dasharray="3 9"/><ellipse rx="138" ry="42" transform="rotate(-38)" stroke="${t.mint}" stroke-width="2"/><ellipse rx="138" ry="42" transform="rotate(38)" stroke="${t.accent}" stroke-width="2"/><path d="M-28 37V-37H4Q36 -37 36 -9Q36 18 4 18H-12" stroke="${t.ink}" stroke-width="12" stroke-linejoin="round"/><circle cx="108" cy="-65" r="7" fill="${t.mint}"/><circle cx="-96" cy="-70" r="7" fill="${t.accent}"/><path d="M-8 -152H8M0 -160V-144M-8 152H8M0 144V160" stroke="${t.muted}"/></g>`;
-}
 export function hero(t) {
   let grid = '';
   for (let x=640; x<1000; x+=32) for (let y=32; y<320; y+=32) grid += `<circle cx="${x}" cy="${y}" r="1" fill="${t.line}"/>`;
@@ -20,7 +19,7 @@ export function hero(t) {
     text(40, 135, 'Peter Greek.', 78, t.ink, 'font-weight="700" letter-spacing="-4"') +
     text(44, 190, 'From native runtimes', 28, t.muted) + text(44, 225, 'to online communities.', 28, t.muted) +
     line(44, 268, 590, 268, t.line) + text(44, 304, 'SYSTEMS', 12, t.mint, mono) + text(170, 304, 'TOOLS', 12, t.mint, mono) + text(273, 304, 'COMMUNITIES', 12, t.mint, mono) +
-    text(44, 332, 'M.S. COMPUTER SCIENCE / WILLIAM & MARY', 11, t.muted, mono) + orbital(t, 799, 180, .91));
+    text(44, 332, 'M.S. COMPUTER SCIENCE / WILLIAM & MARY', 11, t.muted, mono) + monogram(t, 681, 62, .94));
 }
 export function bcgn(t) {
   return svg(1000, 226, 'BCGN / BCRP — founder and lead engineer since 2018', t,
@@ -115,7 +114,7 @@ export function mobile(id, t, data) {
     text(24,113,'Peter Greek.',64,t.ink,'font-weight="700" letter-spacing="-3"')+
     text(26,163,'From native runtimes',25,t.muted)+text(26,197,'to online communities.',25,t.muted)+
     line(26,227,574,227,t.line)+text(26,272,'SYSTEMS / TOOLS / COMMUNITIES',13,t.mint,mono)+
-    text(26,315,'M.S. Computer Science',19,t.ink)+text(26,345,'William & Mary',19,t.muted)+orbital(t,487,311,.28));
+    text(26,315,'M.S. Computer Science',19,t.ink)+text(26,345,'William & Mary',19,t.muted)+monogram(t,441,280,.36));
   if(id==='bcgn') return svg(600,272,'BCGN / BCRP — founder and lead engineer since 2018',t,
     `<rect x="1" y="1" width="7" height="270" rx="3" fill="${t.accent}"/>`+
     text(26,34,'FOUNDER & LEAD ENGINEER / SINCE 2018',11,t.accent,mono)+
