@@ -1,8 +1,8 @@
 # Profile graphics
 
-The profile README is the portfolio. `scripts/render.mjs` defines the vector artwork in two color schemes. No external images, fonts, badges, or image-generation services are needed.
+The profile README is the portfolio. `scripts/render.mjs` defines the vector artwork. Both GitHub theme variants use the approved pottery-orange (`#cd6539`) and black (`#101010`) palette. `scripts/border.mjs` draws the continuous meander frames. No external images, fonts, badges, or image-generation services are needed.
 
-The personal logo is a geometric PG monogram. Its G folds inward like a Greek key, with square terminals and chamfered corners. `scripts/logo.mjs` is the editable source used by both header layouts. `brand/pg-dark.svg` and `brand/pg-light.svg` are generated, transparent standalone versions for use on dark and light backgrounds.
+The personal logo places a regular P beside a square-corner meander G. Its heavier inner stem and broad upper hook follow the user's edited reference; the black P is slightly heavier than the terracotta variant. `scripts/logo.mjs` is the editable source used by both header layouts. `brand/pg-dark.svg` is terracotta for dark backgrounds; `brand/pg-light.svg` is black for orange or light backgrounds. Both are transparent standalone vectors. The desktop header preserves approved draft v9, including its black top and bottom borders. Other cards use a compact version of the same frame.
 
 ## Refresh
 
@@ -29,7 +29,7 @@ The production host runs `deploy/mirror.mjs` every 30 minutes and at startup thr
 
 The mirror reads public files from a single immutable Git commit, verifies the complete allowlisted manifest and SHA-256 hashes, and rejects active/external SVG content. Network or validation failures keep the existing graphics. Each validated image is replaced by a file rename. The task requires no GitHub credentials or SSH key. It does not execute scripts from the public repository.
 
-The mirror checks every image, so accidental deletion of a hosted asset is repaired on its next successful run. README image URLs contain the generation timestamp to refresh GitHub's image proxy cache. BCGN sends a one-day image cache lifetime, so an existing visitor may see a recent snapshot until its cache revalidates.
+The mirror checks every image, so accidental deletion of a hosted asset is repaired on its next successful run. README image URLs contain an artwork hash, plus the generation timestamp for charts, to refresh GitHub's image proxy cache after design or data changes. BCGN sends a one-day image cache lifetime, so an existing visitor may see a recent snapshot until its cache revalidates.
 
 Check the Windows task's `LastTaskResult` and the mirror state file. A `lastFailure` newer than `lastSuccess` needs investigation. GitHub's workflow run history records generation failures. Initial artwork was rasterized and inspected in both themes; live delivery is checked separately through BCGN and GitHub's image proxy.
 

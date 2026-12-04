@@ -1,15 +1,24 @@
 import { monogram } from './logo.mjs';
+import { meanderBorders } from './border.mjs';
 
+const pottery = {
+  bg: '#cd6539', panel: '#c05f32', ink: '#101010', muted: '#321b12',
+  line: '#af502b', accent: '#101010', mint: '#101010', purple: '#101010', faint: '#df956c',
+  chart: ['#101010', '#312018', '#523324', '#74422a', '#935032', '#ad603d'],
+};
 export const themes = {
-  dark: { bg: '#101820', panel: '#151f29', ink: '#f4f0e8', muted: '#a6b5c3', line: '#30404e', accent: '#f3ad73', mint: '#9dd6c5', faint: '#1c2b36', purple: '#c1b4ed' },
-  light: { bg: '#f6f3ed', panel: '#eeeae2', ink: '#17252f', muted: '#526773', line: '#cdcfc8', accent: '#9a492b', mint: '#246f60', faint: '#e1e5df', purple: '#6e589b' },
+  dark: { ...pottery },
+  light: { ...pottery },
 };
 export const escapeXml = value => String(value).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[ch]));
 const text = (x, y, value, size, color, extra = '') => `<text x="${x}" y="${y}" font-size="${size}" fill="${color}" ${extra}>${escapeXml(value)}</text>`;
 const line = (x1, y1, x2, y2, color) => `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${color}"/>`;
 const mono = 'font-family="Consolas,DejaVu Sans Mono,monospace" letter-spacing="2"';
 function svg(w, h, title, t, body) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${escapeXml(title)}"><title>${escapeXml(title)}</title><g font-family="Arial,Helvetica,sans-serif"><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="18" fill="${t.bg}" stroke="${t.line}"/>${body}</g></svg>\n`;
+  const compact = !(w === 1000 && h === 360);
+  const padding = compact ? 28 : 36;
+  const height = h + padding * 2;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${height}" viewBox="0 0 ${w} ${height}" role="img" aria-label="${escapeXml(title)}"><title>${escapeXml(title)}</title><rect x="1" y="1" width="${w-2}" height="${height-2}" rx="18" fill="${t.bg}" stroke="${t.line}"/><g transform="translate(0 ${padding})" font-family="Arial,Helvetica,sans-serif">${body}</g>${meanderBorders(w,height,t.ink,compact)}</svg>\n`;
 }
 export function hero(t) {
   let grid = '';
@@ -19,7 +28,7 @@ export function hero(t) {
     text(40, 135, 'Peter Greek.', 78, t.ink, 'font-weight="700" letter-spacing="-4"') +
     text(44, 190, 'From native runtimes', 28, t.muted) + text(44, 225, 'to online communities.', 28, t.muted) +
     line(44, 268, 590, 268, t.line) + text(44, 304, 'SYSTEMS', 12, t.mint, mono) + text(170, 304, 'TOOLS', 12, t.mint, mono) + text(273, 304, 'COMMUNITIES', 12, t.mint, mono) +
-    text(44, 332, 'M.S. COMPUTER SCIENCE / WILLIAM & MARY', 11, t.muted, mono) + monogram(t, 681, 62, .94));
+    text(44, 332, 'M.S. COMPUTER SCIENCE / WILLIAM & MARY', 11, t.muted, mono) + monogram(t, 622, 43, .95));
 }
 export function bcgn(t) {
   return svg(1000, 226, 'BCGN / BCRP — founder and lead engineer since 2018', t,
@@ -43,7 +52,7 @@ function projectIcon(type, color, t) {
   if (type === 'orbit') body = `<path d="M10 22H115V91H70L44 112V91H10Z" fill="${t.panel}" stroke-linejoin="round"/><ellipse cx="65" cy="57" rx="37" ry="13" transform="rotate(-30 65 57)"/><circle cx="65" cy="57" r="5" fill="${color}"/>`;
   if (type === 'deck') body = `<rect x="26" y="0" width="76" height="130" rx="14" fill="${t.panel}"/><path d="M53 13H75M54 116H75"/>${[0,1,2,3,4,5].map(i=>`<rect x="${39+(i%2)*29}" y="${35+Math.floor(i/2)*23}" width="20" height="15" rx="3" fill="${i===0?color:'none'}"/>`).join('')}`;
   if (type === 'code') body = `<path d="M38 30L7 62L38 94M89 30L120 62L89 94M74 15L54 109" stroke-width="4" stroke-linecap="round"/>`;
-  return `<g transform="translate(825 51)" fill="none" stroke="${color}" stroke-width="2">${body}</g>`;
+  return `<g transform="translate(825 51)" fill="none" stroke="${color}" stroke-width="3">${body}</g>`;
 }
 export function project(id, t) {
   const p=projects[id], c=t[p.color];
@@ -98,7 +107,7 @@ export function languageShares(languages) {
   return entries.map(([name,bytes])=>({name,bytes,share:total?bytes/total:0}));
 }
 export function languages(data,t) {
-  const shares=languageShares(data.languages), colors=[t.mint,t.accent,t.purple,'#73a9cb','#d3b96a',t.muted];
+  const shares=languageShares(data.languages), colors=t.chart;
   let body=text(34,36,'PUBLIC CODE / LANGUAGE MIX',12,t.accent,mono)+text(34,72,`${data.publicRepoCount} public, owned repositories · forks excluded`,18,t.muted),offset=34;
   shares.forEach((item,i)=>{const width=item.share*932; body+=`<rect x="${offset}" y="98" width="${width}" height="12" fill="${colors[i]}"/>`; offset+=width;});
   shares.forEach((item,i)=>{const x=34+(i%3)*316,y=146+Math.floor(i/3)*31; body+=`<circle cx="${x+4}" cy="${y-5}" r="4" fill="${colors[i]}"/>`+text(x+18,y,`${item.name}  ${(item.share*100).toFixed(1)}%`,15,t.ink);});
@@ -114,7 +123,7 @@ export function mobile(id, t, data) {
     text(24,113,'Peter Greek.',64,t.ink,'font-weight="700" letter-spacing="-3"')+
     text(26,163,'From native runtimes',25,t.muted)+text(26,197,'to online communities.',25,t.muted)+
     line(26,227,574,227,t.line)+text(26,272,'SYSTEMS / TOOLS / COMMUNITIES',13,t.mint,mono)+
-    text(26,315,'M.S. Computer Science',19,t.ink)+text(26,345,'William & Mary',19,t.muted)+monogram(t,441,280,.36));
+    text(26,315,'M.S. Computer Science',19,t.ink)+text(26,345,'William & Mary',19,t.muted)+monogram(t,430,266,.4));
   if(id==='bcgn') return svg(600,272,'BCGN / BCRP — founder and lead engineer since 2018',t,
     `<rect x="1" y="1" width="7" height="270" rx="3" fill="${t.accent}"/>`+
     text(26,34,'FOUNDER & LEAD ENGINEER / SINCE 2018',11,t.accent,mono)+
@@ -148,7 +157,7 @@ export function mobile(id, t, data) {
     return svg(600,402,'GitHub contributions during the past 365 days',t,body);
   }
   if(id==='languages') {
-    const shares=languageShares(data.languages),colors=[t.mint,t.accent,t.purple,'#73a9cb','#d3b96a',t.muted];
+    const shares=languageShares(data.languages),colors=t.chart;
     let body=text(26,33,'PUBLIC CODE / LANGUAGE MIX',12,t.accent,mono)+text(26,69,`${data.publicRepoCount} owned repos · forks excluded`,21,t.muted),offset=26;
     shares.forEach((item,i)=>{const width=item.share*548;body+=`<rect x="${offset}" y="95" width="${width}" height="12" fill="${colors[i]}"/>`;offset+=width;});
     shares.forEach((item,i)=>{const x=26+(i%2)*286,y=148+Math.floor(i/2)*35;body+=`<circle cx="${x+4}" cy="${y-6}" r="4" fill="${colors[i]}"/>`+text(x+17,y,`${item.name} ${(item.share*100).toFixed(1)}%`,19,t.ink);});

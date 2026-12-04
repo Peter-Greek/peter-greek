@@ -52,11 +52,14 @@ const files=Object.entries(assets).map(([name,content])=>({name,sha256:createHas
 const manifest={schema:1,generatedAt:data.generatedAt,files};
 await mkdir(root+'assets',{recursive:true}); await mkdir(root+'data',{recursive:true});
 await mkdir(root+'brand',{recursive:true});
-for(const [name,t] of Object.entries(themes)) await writeFile(root+`brand/pg-${name}.svg`,logoSvg(t));
+for(const [name,ink] of Object.entries({dark:'#cd6539',light:'#101010'})) await writeFile(root+`brand/pg-${name}.svg`,logoSvg({ink}));
 for(const [name,content] of Object.entries(assets)) { await writeFile(root+`assets/${name}.tmp`,content); await rename(root+`assets/${name}.tmp`,root+`assets/${name}`); }
 await writeFile(root+'assets/manifest.json',JSON.stringify(manifest,null,2)+'\n');
 if(!offline) await writeFile(root+'data/public-github.json',JSON.stringify(data,null,2)+'\n');
 const readme=await readFile(root+'README.md','utf8');
 const revision=data.generatedAt.replace(/\D/g,'').slice(0,12);
-await writeFile(root+'README.md',readme.replace(/(https:\/\/bcgn\.net\/img\/github-profile\/[a-z-]+\.svg)\?v=[\w-]+/g,`$1?v=${revision}`));
+// Artwork changes need fresh image-proxy URLs even when rendering saved data.
+const artRevision=createHash('sha256').update(JSON.stringify(files)).digest('hex').slice(0,10);
+const withArtwork=readme.replace(/(assets\/(?:hero|bcgn|onami|orbit|blainedeck|xlua)(?:-mobile)?-(?:dark|light)\.svg)(?:\?v=[\w-]+)?/g,`$1?v=${artRevision}`);
+await writeFile(root+'README.md',withArtwork.replace(/(https:\/\/bcgn\.net\/img\/github-profile\/[a-z-]+\.svg)\?v=[\w-]+/g,`$1?v=${revision}-${artRevision}`));
 console.log(`Built ${files.length} SVG assets from ${data.date} public-profile data.`);
