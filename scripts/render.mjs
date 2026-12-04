@@ -2,9 +2,10 @@ import { monogram } from './logo.mjs';
 import { meanderBorders } from './border.mjs';
 
 const pottery = {
-  bg: '#cd6539', panel: '#c05f32', ink: '#101010', muted: '#321b12',
-  line: '#af502b', accent: '#101010', mint: '#101010', purple: '#101010', faint: '#df956c',
-  chart: ['#101010', '#312018', '#523324', '#74422a', '#935032', '#ad603d'],
+  bg: '#101010', panel: '#1c1714', ink: '#f0d8ca', muted: '#c8b1a6',
+  line: '#49342a', accent: '#cd6539', logo: '#cd6539', mint: '#cd6539', purple: '#cd6539', faint: '#2b211b',
+  heat: ['#905036', '#bd5a35', '#dd8557', '#f0b18c'],
+  chart: ['#cd6539', '#e49a70', '#a94d31', '#efc8af', '#b7795c', '#f3ddd0'],
 };
 export const themes = {
   dark: { ...pottery },
@@ -18,7 +19,7 @@ function svg(w, h, title, t, body) {
   const compact = !(w === 1000 && h === 360);
   const padding = compact ? 28 : 36;
   const height = h + padding * 2;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${height}" viewBox="0 0 ${w} ${height}" role="img" aria-label="${escapeXml(title)}"><title>${escapeXml(title)}</title><rect x="1" y="1" width="${w-2}" height="${height-2}" rx="18" fill="${t.bg}" stroke="${t.line}"/><g transform="translate(0 ${padding})" font-family="Arial,Helvetica,sans-serif">${body}</g>${meanderBorders(w,height,t.ink,compact)}</svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${height}" viewBox="0 0 ${w} ${height}" role="img" aria-label="${escapeXml(title)}"><title>${escapeXml(title)}</title><rect x="1" y="1" width="${w-2}" height="${height-2}" rx="18" fill="${t.bg}" stroke="${t.line}"/><g transform="translate(0 ${padding})" font-family="Arial,Helvetica,sans-serif">${body}</g>${meanderBorders(w,height,t.accent,compact)}</svg>\n`;
 }
 export function hero(t) {
   let grid = '';
@@ -76,20 +77,23 @@ export function activityStats(days, today) {
   while (byDate.get(cursor.toISOString().slice(0,10))>0) { current++; cursor.setUTCDate(cursor.getUTCDate()-1); }
   return { total: sorted.reduce((n,d)=>n+d.count,0), active: sorted.filter(d=>d.count>0).length, longest, current };
 }
+function heatColor(days,t) {
+  const counts=days.filter(d=>d.count>0).map(d=>d.count).sort((a,b)=>a-b);
+  const cuts=[.25,.5,.75].map(q=>counts[Math.floor((counts.length-1)*q)]??0);
+  return count=>count===0?t.faint:t.heat[count<=cuts[0]?0:count<=cuts[1]?1:count<=cuts[2]?2:3];
+}
 export function activity(data,t) {
   const s=activityStats(data.days,data.date), w=1000;
   let body=text(34,39,'THE PRACTICE / PAST 365 DAYS',12,t.accent,mono);
   const vals=[[s.total.toLocaleString('en-US'),'contributions'],[s.active,'active days'],[`${s.current} days`,'current streak'],[`${s.longest} days`,'longest streak in period']];
   vals.forEach(([v,label],i)=> { body+=text(34+i*245,98,v,38,t.ink,'font-weight="700"')+text(34+i*245,127,label,15,t.muted); });
   const startDay=new Date(data.days[0].date+'T12:00:00Z').getUTCDay();
-  const max=Math.max(...data.days.map(d=>d.count),1), shades=[t.faint, t.line, t.mint];
+  const colorFor=heatColor(data.days,t);
   const columns=Math.ceil((startDay+data.days.length)/7), step=Math.min(17,930/columns), box=step-4;
   const months=new Set();
   data.days.forEach((d,i)=>{
     const index=startDay+i, col=Math.floor(index/7), row=index%7;
-    const color=d.count===0?shades[0]:d.count<max*.2?shades[1]:shades[2];
-    const opacity=d.count===0?1:d.count<max*.2?1:.45+.55*Math.min(d.count/max,1);
-    body+=`<rect x="${34+col*step}" y="${177+row*step}" width="${box}" height="${box}" rx="2" fill="${color}" opacity="${opacity}"><title>${d.date}: ${d.count} contributions</title></rect>`;
+    body+=`<rect x="${34+col*step}" y="${177+row*step}" width="${box}" height="${box}" rx="2" fill="${colorFor(d.count)}"><title>${d.date}: ${d.count} contributions</title></rect>`;
     const month=d.date.slice(0,7);
     if (!months.has(month) && (d.date.endsWith('-01')||i===0)) {
       months.add(month);
@@ -150,9 +154,9 @@ export function mobile(id, t, data) {
       const x=26+(i%2)*286,y=91+Math.floor(i/2)*90;
       body+=text(x,y,v,38,t.ink,'font-weight="700"')+text(x,y+27,label,19,t.muted);
     });
-    const startDay=new Date(data.days[0].date+'T12:00:00Z').getUTCDay(),max=Math.max(...data.days.map(d=>d.count),1);
+    const startDay=new Date(data.days[0].date+'T12:00:00Z').getUTCDay(),colorFor=heatColor(data.days,t);
     const step=548/Math.ceil((startDay+data.days.length)/7);
-    data.days.forEach((d,i)=>{const n=startDay+i;body+=`<rect x="${26+Math.floor(n/7)*step}" y="${242+n%7*step}" width="${step-2}" height="${step-2}" rx="1" fill="${d.count?t.mint:t.faint}" opacity="${d.count?.35+.65*d.count/max:1}"/>`;});
+    data.days.forEach((d,i)=>{const n=startDay+i;body+=`<rect x="${26+Math.floor(n/7)*step}" y="${242+n%7*step}" width="${step-2}" height="${step-2}" rx="1" fill="${colorFor(d.count)}"/>`;});
     body+=text(26,348,`GitHub calendar · refreshed ${data.date}`,15,t.muted)+text(26,377,'Current streak may end yesterday.',15,t.muted);
     return svg(600,402,'GitHub contributions during the past 365 days',t,body);
   }

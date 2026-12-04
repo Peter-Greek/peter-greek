@@ -1,8 +1,8 @@
 # Profile graphics
 
-The profile README is the portfolio. `scripts/render.mjs` defines the vector artwork. Both GitHub theme variants use the approved pottery-orange (`#cd6539`) and black (`#101010`) palette. `scripts/border.mjs` draws the continuous meander frames. No external images, fonts, badges, or image-generation services are needed.
+The profile README is the portfolio. `scripts/render.mjs` defines the vector artwork. Both GitHub theme variants use black (`#101010`) panels, pottery-orange (`#cd6539`) artwork, and warm ivory/neutral text for contrast. `scripts/border.mjs` draws the continuous meander frames. No external images, fonts, badges, or image-generation services are needed.
 
-The personal logo places a regular P beside a square-corner meander G. Its heavier inner stem and broad upper hook follow the user's edited reference; the black P is slightly heavier than the terracotta variant. `scripts/logo.mjs` is the editable source used by both header layouts. `brand/pg-dark.svg` is terracotta for dark backgrounds; `brand/pg-light.svg` is black for orange or light backgrounds. Both are transparent standalone vectors. The desktop header preserves approved draft v9, including its black top and bottom borders. Other cards use a compact version of the same frame.
+The personal logo places a regular P beside a square-corner meander G. Its heavier inner stem and broad upper hook follow the user's edited reference; the black P is slightly heavier than the terracotta variant. `scripts/logo.mjs` is the editable source used by both header layouts. `brand/pg-dark.svg` is terracotta for dark backgrounds; `brand/pg-light.svg` is black for orange or light backgrounds. Both are transparent standalone vectors. The header retains the approved layout and top/bottom border geometry, in the dark palette. Other cards use a compact version of the same frame. Activity heatmaps use four visible clay shades based on nonzero-count quartiles; zero-count cells stay dark. Language charts use contrasting clay and ivory tones.
 
 ## Refresh
 
