@@ -79,18 +79,18 @@ Gameplay is only part of it. I've built web portals, Discord integrations, staff
 
 <a href="https://github.com/Peter-Greek?tab=overview">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/activity-mobile-light.svg?v=202612091234-c0cb96d02b">
-    <source media="(max-width: 600px)" srcset="https://bcgn.net/img/github-profile/activity-mobile-dark.svg?v=202612091234-c0cb96d02b">
-    <source media="(prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/activity-light.svg?v=202612091234-c0cb96d02b">
-    <img src="https://bcgn.net/img/github-profile/activity-dark.svg?v=202612091234-c0cb96d02b" alt="GitHub contribution activity over the past 365 days. Custom chart hosted on BCGN; the image includes its refresh date." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/activity-mobile-light.svg?v=202612091826-c0cb96d02b">
+    <source media="(max-width: 600px)" srcset="https://bcgn.net/img/github-profile/activity-mobile-dark.svg?v=202612091826-c0cb96d02b">
+    <source media="(prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/activity-light.svg?v=202612091826-c0cb96d02b">
+    <img src="https://bcgn.net/img/github-profile/activity-dark.svg?v=202612091826-c0cb96d02b" alt="GitHub contribution activity over the past 365 days. Custom chart hosted on BCGN; the image includes its refresh date." width="100%">
   </picture>
 </a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/languages-mobile-light.svg?v=202612091234-c0cb96d02b">
-  <source media="(max-width: 600px)" srcset="https://bcgn.net/img/github-profile/languages-mobile-dark.svg?v=202612091234-c0cb96d02b">
-  <source media="(prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/languages-light.svg?v=202612091234-c0cb96d02b">
-  <img src="https://bcgn.net/img/github-profile/languages-dark.svg?v=202612091234-c0cb96d02b" alt="Language distribution by code size in my public, owned, non-fork repositories. Private projects and collaborative organization repositories are excluded." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/languages-mobile-light.svg?v=202612091826-c0cb96d02b">
+  <source media="(max-width: 600px)" srcset="https://bcgn.net/img/github-profile/languages-mobile-dark.svg?v=202612091826-c0cb96d02b">
+  <source media="(prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/languages-light.svg?v=202612091826-c0cb96d02b">
+  <img src="https://bcgn.net/img/github-profile/languages-dark.svg?v=202612091826-c0cb96d02b" alt="Language distribution by code size in my public, owned, non-fork repositories. Private projects and collaborative organization repositories are excluded." width="100%">
 </picture>
 
 <p align="center"><sub>Custom graphics, hosted on BCGN. <a href="assets/activity-dark.svg">Activity snapshot</a> · <a href="assets/languages-dark.svg">Language snapshot</a></sub></p>
