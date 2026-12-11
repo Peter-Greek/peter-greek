@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T18:29:51.331Z",
+  "generatedAt": "2026-12-11T00:47:33.452Z",
   "files": [
     {
       "name": "hero-dark.svg",
@@ -28,7 +28,7 @@
     },
     {
       "name": "activity-dark.svg",
-      "sha256": "9fc1b0f65c8cec5c273e5598eabf6943b5dea9554760231d27150f7a11e1c05b"
+      "sha256": "854bc68fca8793675f28c6a88f46a0ef1d4041e76504d80dab12df01eee64ae7"
     },
     {
       "name": "languages-dark.svg",
@@ -60,7 +60,7 @@
     },
     {
       "name": "activity-mobile-dark.svg",
-      "sha256": "991658e197dcfe00933f9dedf00c274de8e73b9cd525fa120973e4597ab59602"
+      "sha256": "9774304286286b96c0d8516f4a6a0f09285a4cbfe2cae0b673ad7c0c78f5718d"
     },
     {
       "name": "languages-mobile-dark.svg",
@@ -92,7 +92,7 @@
     },
     {
       "name": "activity-light.svg",
-      "sha256": "9fc1b0f65c8cec5c273e5598eabf6943b5dea9554760231d27150f7a11e1c05b"
+      "sha256": "854bc68fca8793675f28c6a88f46a0ef1d4041e76504d80dab12df01eee64ae7"
     },
     {
       "name": "languages-light.svg",
@@ -124,7 +124,7 @@
     },
     {
       "name": "activity-mobile-light.svg",
-      "sha256": "991658e197dcfe00933f9dedf00c274de8e73b9cd525fa120973e4597ab59602"
+      "sha256": "9774304286286b96c0d8516f4a6a0f09285a4cbfe2cae0b673ad7c0c78f5718d"
     },
     {
       "name": "languages-mobile-light.svg",
