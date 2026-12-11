@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T06:38:59.554Z",
+  "generatedAt": "2026-12-11T12:33:06.344Z",
   "files": [
     {
       "name": "hero-dark.svg",
@@ -28,11 +28,11 @@
     },
     {
       "name": "activity-dark.svg",
-      "sha256": "78b17abe821acb13d6459355a7102e5f84a6e45203fe6172a5bb7117a6660c63"
+      "sha256": "bb4c219769f73fb2e2a99f67dfeb9ac067586b6c918b99387b42349f52623721"
     },
     {
       "name": "languages-dark.svg",
-      "sha256": "efdc6a1315e531be849ae9c8ed8cc4cfcee5d3615eb27df99d498b5f24257040"
+      "sha256": "ba9aa74006aaa7e61811d748ad61e6ea8e4b681c715f485f6eb6072a699a844b"
     },
     {
       "name": "hero-mobile-dark.svg",
@@ -60,11 +60,11 @@
     },
     {
       "name": "activity-mobile-dark.svg",
-      "sha256": "7e2b7606c592d2a1b7901808b30ed64b7d96b22641fd1b1df4f4139a63053461"
+      "sha256": "1138c8ea2702d97505e364d3297d6e48b22025d488345e3903ad5fade249c2f0"
     },
     {
       "name": "languages-mobile-dark.svg",
-      "sha256": "d88a86652e0ab8bafe6a2408289fcfc436aea5dfa057d8ed82f95195eb04ff28"
+      "sha256": "06ac821815541531d110d450980fc9ae9f145ef3d2389f5aa24a0f8d288719e0"
     },
     {
       "name": "hero-light.svg",
@@ -92,11 +92,11 @@
     },
     {
       "name": "activity-light.svg",
-      "sha256": "78b17abe821acb13d6459355a7102e5f84a6e45203fe6172a5bb7117a6660c63"
+      "sha256": "bb4c219769f73fb2e2a99f67dfeb9ac067586b6c918b99387b42349f52623721"
     },
     {
       "name": "languages-light.svg",
-      "sha256": "efdc6a1315e531be849ae9c8ed8cc4cfcee5d3615eb27df99d498b5f24257040"
+      "sha256": "ba9aa74006aaa7e61811d748ad61e6ea8e4b681c715f485f6eb6072a699a844b"
     },
     {
       "name": "hero-mobile-light.svg",
@@ -124,11 +124,11 @@
     },
     {
       "name": "activity-mobile-light.svg",
-      "sha256": "7e2b7606c592d2a1b7901808b30ed64b7d96b22641fd1b1df4f4139a63053461"
+      "sha256": "1138c8ea2702d97505e364d3297d6e48b22025d488345e3903ad5fade249c2f0"
     },
     {
       "name": "languages-mobile-light.svg",
-      "sha256": "d88a86652e0ab8bafe6a2408289fcfc436aea5dfa057d8ed82f95195eb04ff28"
+      "sha256": "06ac821815541531d110d450980fc9ae9f145ef3d2389f5aa24a0f8d288719e0"
     }
   ]
 }
