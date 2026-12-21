@@ -44,15 +44,16 @@ export function bcgn(t) {
 const projects = {
   onami: { name: 'oNami', label: 'INDEPENDENT / OPEN SOURCE', description: ['Study with less friction.', 'Anki imports. FSRS reviews. Your data stays local.'], stack: 'ELECTRON / REACT / TYPESCRIPT / SQLITE', color: 'mint', icon: 'cards', cta: 'Explore the code ↗' },
   orbit: { name: 'Orbit Chat', label: 'COLLABORATIVE / OPEN SOURCE', description: ['Private conversations, built for desktop.', 'My work: recovery, authentication & chat controls.'], stack: 'ELECTRON / TYPESCRIPT / NESTJS / POSTGRESQL', color: 'purple', icon: 'orbit', cta: 'Explore the code ↗' },
-  blainedeck: { name: 'BlaineDeck', label: 'INDEPENDENT / PRIVATE PROJECT', description: ['Your development setup, in your hand.', 'Coding agents, shell jobs & PC controls from Android.'], stack: 'C# / .NET / WINUI 3 / KOTLIN / COMPOSE', color: 'accent', icon: 'deck', cta: 'WINDOWS + ANDROID' },
-  xlua: { name: 'xLua', label: 'INDEPENDENT / PRIVATE PROJECT', description: ['One native API. Two scripting languages.', 'Lua + Python, hot reload & per-server asset delivery.'], stack: 'C++ / LUA / PYTHON / CMAKE / SDL2', color: 'mint', icon: 'code', cta: 'NATIVE + SCRIPTABLE' },
+  blainedeck: { name: 'BlaineDeck', label: 'DEVELOPER TOOLS / INVITE ONLY', description: ['Take your coding agents with you.', 'Resume sessions, run shell commands and follow live output from your phone.'], stack: 'C# / .NET / WINUI 3 / KOTLIN / COMPOSE', color: 'accent', icon: 'deck', cta: 'View on GitHub ↗' },
+  // The deployed BCGN mirror requires the original xlua filenames in its manifest.
+  xlua: { name: 'BlaineLink', label: 'SOCIAL GAMING / PRIVATE BETA', description: ['Switch games with your friends.', 'See what they’re playing, chat and join their server from one launcher.'], stack: 'C++ / LUA / PYTHON / DIRECT3D 11 / CHROMIUM', color: 'mint', icon: 'link', cta: 'Visit BlaineLink ↗' },
 };
 function projectIcon(type, color, t) {
   let body;
   if (type === 'cards') body = `<rect x="5" y="5" width="98" height="112" rx="12" transform="rotate(-12 54 61)" stroke="${t.line}"/><rect x="24" y="16" width="98" height="112" rx="12" fill="${t.panel}"/><path d="M46 48H97M46 63H84M46 95L58 106L88 80"/>`;
   if (type === 'orbit') body = `<path d="M10 22H115V91H70L44 112V91H10Z" fill="${t.panel}" stroke-linejoin="round"/><ellipse cx="65" cy="57" rx="37" ry="13" transform="rotate(-30 65 57)"/><circle cx="65" cy="57" r="5" fill="${color}"/>`;
   if (type === 'deck') body = `<rect x="26" y="0" width="76" height="130" rx="14" fill="${t.panel}"/><path d="M53 13H75M54 116H75"/>${[0,1,2,3,4,5].map(i=>`<rect x="${39+(i%2)*29}" y="${35+Math.floor(i/2)*23}" width="20" height="15" rx="3" fill="${i===0?color:'none'}"/>`).join('')}`;
-  if (type === 'code') body = `<path d="M38 30L7 62L38 94M89 30L120 62L89 94M74 15L54 109" stroke-width="4" stroke-linecap="round"/>`;
+  if (type === 'link') body = `<rect x="5" y="5" width="118" height="118" rx="30" fill="${t.panel}" stroke="${t.line}"/><g stroke-width="6"><rect x="18" y="40" width="56" height="36" rx="18" transform="rotate(-30 46 58)"/><rect x="54" y="52" width="56" height="36" rx="18" transform="rotate(-30 82 70)"/></g>`;
   return `<g transform="translate(825 51)" fill="none" stroke="${color}" stroke-width="3">${body}</g>`;
 }
 export function project(id, t) {
@@ -60,7 +61,9 @@ export function project(id, t) {
   return svg(1000, 234, `${p.name} — ${p.description.join(' ')}`, t,
     text(34, 36, p.label, 11, c, mono) + text(32, 86, p.name, 40, t.ink, 'font-weight="700" letter-spacing="-1"') +
     text(34, 126, p.description[0], 23, t.ink) + text(34, 156, p.description[1], 19, t.muted) +
-    line(34, 181, 770, 181, t.line) + text(34, 211, p.stack, 10, c, mono) + text(815, 211, p.cta, 11, t.muted) + projectIcon(p.icon,c,t));
+    line(34, 181, 770, 181, t.line) + text(34, 211, p.stack, 10, c, mono) +
+    (id==='blainedeck'||id==='xlua' ? text(889,211,p.cta,14,t.muted,'text-anchor="middle"') : text(815,211,p.cta,11,t.muted)) +
+    projectIcon(p.icon,c,t));
 }
 export function activityStats(days, today) {
   const sorted = [...days].filter(d=>d.date<=today).sort((a,b)=>a.date.localeCompare(b.date));
@@ -139,13 +142,14 @@ export function mobile(id, t, data) {
     const lines={
       onami:['Study with less friction.','Anki imports. FSRS spaced repetition.','Your data stays local.'],
       orbit:['Private conversations, built for desktop.','My work: account recovery,','authentication & chat controls.'],
-      blainedeck:['Your development setup, in your hand.','Coding agents, shell jobs & PC controls','from your Android phone.'],
-      xlua:['One native API. Two scripting languages.','Lua + Python, hot reload & automatic','per-server script and asset delivery.'],
+      blainedeck:[p.description[0],'Resume sessions, run shell commands','and follow live output from your phone.'],
+      xlua:[p.description[0],'See what they’re playing, chat and join','their server from one launcher.'],
     }[id];
     return svg(600,290,`${p.name} — ${p.description.join(' ')}`,t,
       text(26,34,p.label,11,c,mono)+text(24,91,p.name,43,t.ink,'font-weight="700"')+
       text(26,135,lines[0],23,t.ink)+text(26,169,lines[1],21,t.muted)+text(26,199,lines[2],21,t.muted)+
-      line(26,225,574,225,t.line)+text(26,262,p.stack,9,c,mono));
+      line(26,225,574,225,t.line)+text(26,262,p.stack,9,c,mono)+
+      (id==='blainedeck'||id==='xlua' ? text(573,262,p.cta,15,t.muted,'text-anchor="end"') : ''));
   }
   if(id==='activity') {
     const s=activityStats(data.days,data.date);

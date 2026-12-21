@@ -20,11 +20,11 @@
     },
     {
       "name": "blainedeck-dark.svg",
-      "sha256": "e4f72be9970dac95b33a6887aada9813ce53857ea6ee8cae087180b6e22619e9"
+      "sha256": "13d2426a39392e2d50bb0a0428ab6f71964230bf20eba6736ed1645190e1363e"
     },
     {
       "name": "xlua-dark.svg",
-      "sha256": "f28c4ae2e1e460b923a11e9f2814953ad21805b99171a0de1bd9b4dfdeca208f"
+      "sha256": "b69607ab5b578edb4b375b9fc104957f40f6ca363bc3b9c0dcfae1984220646f"
     },
     {
       "name": "activity-dark.svg",
@@ -52,11 +52,11 @@
     },
     {
       "name": "blainedeck-mobile-dark.svg",
-      "sha256": "9cb85b156d3c88044f8df0689ecbedc47ca232f08668f89a0363183e710aa0e1"
+      "sha256": "15e1da07ae7930a070bb31b912f6feec53a221d4ebbffcd14136ee647fa6caa5"
     },
     {
       "name": "xlua-mobile-dark.svg",
-      "sha256": "ebe09e1c647dc41a25ef8eb9045a5ebea4664567d6e76d8a9a2cb4d15895ffd6"
+      "sha256": "a61fb9d3265fb34e18c99552767cf079217484b34435718722452b958efaa50e"
     },
     {
       "name": "activity-mobile-dark.svg",
@@ -84,11 +84,11 @@
     },
     {
       "name": "blainedeck-light.svg",
-      "sha256": "e4f72be9970dac95b33a6887aada9813ce53857ea6ee8cae087180b6e22619e9"
+      "sha256": "13d2426a39392e2d50bb0a0428ab6f71964230bf20eba6736ed1645190e1363e"
     },
     {
       "name": "xlua-light.svg",
-      "sha256": "f28c4ae2e1e460b923a11e9f2814953ad21805b99171a0de1bd9b4dfdeca208f"
+      "sha256": "b69607ab5b578edb4b375b9fc104957f40f6ca363bc3b9c0dcfae1984220646f"
     },
     {
       "name": "activity-light.svg",
@@ -116,11 +116,11 @@
     },
     {
       "name": "blainedeck-mobile-light.svg",
-      "sha256": "9cb85b156d3c88044f8df0689ecbedc47ca232f08668f89a0363183e710aa0e1"
+      "sha256": "15e1da07ae7930a070bb31b912f6feec53a221d4ebbffcd14136ee647fa6caa5"
     },
     {
       "name": "xlua-mobile-light.svg",
-      "sha256": "ebe09e1c647dc41a25ef8eb9045a5ebea4664567d6e76d8a9a2cb4d15895ffd6"
+      "sha256": "a61fb9d3265fb34e18c99552767cf079217484b34435718722452b958efaa50e"
     },
     {
       "name": "activity-mobile-light.svg",
