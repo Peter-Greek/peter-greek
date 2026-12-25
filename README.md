@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/hero-mobile-light.svg?v=aead2586a6">
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile-dark.svg?v=aead2586a6">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=aead2586a6">
-  <img src="assets/hero-dark.svg?v=aead2586a6" alt="Peter Greek. Software engineer and founder. From native runtimes to online communities." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/hero-mobile-light.svg?v=b0a8df5dbf">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-dark.svg?v=b0a8df5dbf">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=b0a8df5dbf">
+  <img src="assets/hero-dark.svg?v=b0a8df5dbf" alt="Peter Greek. Software engineer and founder. From native runtimes to online communities." width="100%">
 </picture>
 
 <p align="center">
@@ -20,10 +20,10 @@ I founded **Blaine County Gaming Network** in 2018 and lead engineering for **BC
 
 <a href="https://bcgn.net">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/bcgn-mobile-light.svg?v=aead2586a6">
-    <source media="(max-width: 600px)" srcset="assets/bcgn-mobile-dark.svg?v=aead2586a6">
-    <source media="(prefers-color-scheme: light)" srcset="assets/bcgn-light.svg?v=aead2586a6">
-    <img src="assets/bcgn-dark.svg?v=aead2586a6" alt="BCGN / BCRP. Founder and lead engineer since 2018. Gameplay, a community portal, production tools, and developer education." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/bcgn-mobile-light.svg?v=b0a8df5dbf">
+    <source media="(max-width: 600px)" srcset="assets/bcgn-mobile-dark.svg?v=b0a8df5dbf">
+    <source media="(prefers-color-scheme: light)" srcset="assets/bcgn-light.svg?v=b0a8df5dbf">
+    <img src="assets/bcgn-dark.svg?v=b0a8df5dbf" alt="BCGN / BCRP. Founder and lead engineer since 2018. Gameplay, a community portal, production tools, and developer education." width="100%">
   </picture>
 </a>
 
@@ -33,37 +33,37 @@ Gameplay is only part of it. I've built web portals, Discord integrations, staff
 
 <a href="https://github.com/Peter-Greek/oNami">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/onami-mobile-light.svg?v=aead2586a6">
-    <source media="(max-width: 600px)" srcset="assets/onami-mobile-dark.svg?v=aead2586a6">
-    <source media="(prefers-color-scheme: light)" srcset="assets/onami-light.svg?v=aead2586a6">
-    <img src="assets/onami-dark.svg?v=aead2586a6" alt="oNami / Independent project. An offline-first study app with Anki imports, FSRS spaced repetition, local SQLite storage, and optional AI card creation. Electron, React, TypeScript." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/onami-mobile-light.svg?v=b0a8df5dbf">
+    <source media="(max-width: 600px)" srcset="assets/onami-mobile-dark.svg?v=b0a8df5dbf">
+    <source media="(prefers-color-scheme: light)" srcset="assets/onami-light.svg?v=b0a8df5dbf">
+    <img src="assets/onami-dark.svg?v=b0a8df5dbf" alt="oNami / Independent project. An offline-first study app with Anki imports, FSRS spaced repetition, local SQLite storage, and optional AI card creation. Electron, React, TypeScript." width="100%">
   </picture>
 </a>
 
 <a href="https://github.com/orbit-chat/orbit-chat">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/orbit-mobile-light.svg?v=aead2586a6">
-    <source media="(max-width: 600px)" srcset="assets/orbit-mobile-dark.svg?v=aead2586a6">
-    <source media="(prefers-color-scheme: light)" srcset="assets/orbit-light.svg?v=aead2586a6">
-    <img src="assets/orbit-dark.svg?v=aead2586a6" alt="Orbit Chat / Collaborative project. Private desktop messaging with on-device encryption. My work includes account recovery, authentication, chat controls, and client/backend integration. Electron, TypeScript, NestJS, PostgreSQL." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/orbit-mobile-light.svg?v=b0a8df5dbf">
+    <source media="(max-width: 600px)" srcset="assets/orbit-mobile-dark.svg?v=b0a8df5dbf">
+    <source media="(prefers-color-scheme: light)" srcset="assets/orbit-light.svg?v=b0a8df5dbf">
+    <img src="assets/orbit-dark.svg?v=b0a8df5dbf" alt="Orbit Chat / Collaborative project. Private desktop messaging with on-device encryption. My work includes account recovery, authentication, chat controls, and client/backend integration. Electron, TypeScript, NestJS, PostgreSQL." width="100%">
   </picture>
 </a>
 
 <a href="https://github.com/Peter-Greek/BlaineDeck-info">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/blainedeck-mobile-light.svg?v=aead2586a6">
-    <source media="(max-width: 600px)" srcset="assets/blainedeck-mobile-dark.svg?v=aead2586a6">
-    <source media="(prefers-color-scheme: light)" srcset="assets/blainedeck-light.svg?v=aead2586a6">
-    <img src="assets/blainedeck-dark.svg?v=aead2586a6" alt="BlaineDeck. Resume coding agent sessions, run shell commands and follow live output from your phone. View the product tour and engineering notes on GitHub." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/blainedeck-mobile-light.svg?v=b0a8df5dbf">
+    <source media="(max-width: 600px)" srcset="assets/blainedeck-mobile-dark.svg?v=b0a8df5dbf">
+    <source media="(prefers-color-scheme: light)" srcset="assets/blainedeck-light.svg?v=b0a8df5dbf">
+    <img src="assets/blainedeck-dark.svg?v=b0a8df5dbf" alt="BlaineDeck. Resume coding agent sessions, run shell commands and follow live output from your phone. View the product tour and engineering notes on GitHub." width="100%">
   </picture>
 </a>
 
 <a href="https://bcgn.net/blaine-link">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/xlua-mobile-light.svg?v=aead2586a6">
-    <source media="(max-width: 600px)" srcset="assets/xlua-mobile-dark.svg?v=aead2586a6">
-    <source media="(prefers-color-scheme: light)" srcset="assets/xlua-light.svg?v=aead2586a6">
-    <img src="assets/xlua-dark.svg?v=aead2586a6" alt="BlaineLink. A social gaming launcher in private beta. See what friends are playing, chat and join their server across supported games. Visit BlaineLink." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/xlua-mobile-light.svg?v=b0a8df5dbf">
+    <source media="(max-width: 600px)" srcset="assets/xlua-mobile-dark.svg?v=b0a8df5dbf">
+    <source media="(prefers-color-scheme: light)" srcset="assets/xlua-light.svg?v=b0a8df5dbf">
+    <img src="assets/xlua-dark.svg?v=b0a8df5dbf" alt="BlaineLink. A social gaming launcher in private beta. See what friends are playing, chat and join their server across supported games. Visit BlaineLink." width="100%">
   </picture>
 </a>
 
@@ -83,18 +83,18 @@ Gameplay is only part of it. I've built web portals, Discord integrations, staff
 
 <a href="https://github.com/Peter-Greek?tab=overview">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/activity-mobile-light.svg?v=202612241823-aead2586a6">
-    <source media="(max-width: 600px)" srcset="https://bcgn.net/img/github-profile/activity-mobile-dark.svg?v=202612241823-aead2586a6">
-    <source media="(prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/activity-light.svg?v=202612241823-aead2586a6">
-    <img src="https://bcgn.net/img/github-profile/activity-dark.svg?v=202612241823-aead2586a6" alt="GitHub contribution activity over the past 365 days. Custom chart hosted on BCGN; the image includes its refresh date." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/activity-mobile-light.svg?v=202612250038-b0a8df5dbf">
+    <source media="(max-width: 600px)" srcset="https://bcgn.net/img/github-profile/activity-mobile-dark.svg?v=202612250038-b0a8df5dbf">
+    <source media="(prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/activity-light.svg?v=202612250038-b0a8df5dbf">
+    <img src="https://bcgn.net/img/github-profile/activity-dark.svg?v=202612250038-b0a8df5dbf" alt="GitHub contribution activity over the past 365 days. Custom chart hosted on BCGN; the image includes its refresh date." width="100%">
   </picture>
 </a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/languages-mobile-light.svg?v=202612241823-aead2586a6">
-  <source media="(max-width: 600px)" srcset="https://bcgn.net/img/github-profile/languages-mobile-dark.svg?v=202612241823-aead2586a6">
-  <source media="(prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/languages-light.svg?v=202612241823-aead2586a6">
-  <img src="https://bcgn.net/img/github-profile/languages-dark.svg?v=202612241823-aead2586a6" alt="Language distribution by code size in my public, owned, non-fork repositories. Private projects and collaborative organization repositories are excluded." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/languages-mobile-light.svg?v=202612250038-b0a8df5dbf">
+  <source media="(max-width: 600px)" srcset="https://bcgn.net/img/github-profile/languages-mobile-dark.svg?v=202612250038-b0a8df5dbf">
+  <source media="(prefers-color-scheme: light)" srcset="https://bcgn.net/img/github-profile/languages-light.svg?v=202612250038-b0a8df5dbf">
+  <img src="https://bcgn.net/img/github-profile/languages-dark.svg?v=202612250038-b0a8df5dbf" alt="Language distribution by code size in my public, owned, non-fork repositories. Private projects and collaborative organization repositories are excluded." width="100%">
 </picture>
 
 <p align="center"><sub>Custom graphics, hosted on BCGN. <a href="assets/activity-dark.svg">Activity snapshot</a> · <a href="assets/languages-dark.svg">Language snapshot</a></sub></p>
